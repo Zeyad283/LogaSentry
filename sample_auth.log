@@ -48,3 +48,16 @@ INVALID LOG ENTRY FORMAT
 2026-12-01 10:50:59 user=malak ip=192.168.1.145 status=SUCCESS
 2026-12-01 10:55:12 user=sherif ip=192.168.1.150 status=SUCCESS
 2026-12-01 11:00:00 user=admin ip=192.168.1.10 status=SUCCESS
+2026-12-01 11:05:00 user=admin ip=192.168.1.200 status=FAILED
+2026-12-01 11:05:15 user=admin ip=192.168.1.200 status=FAILED
+2026-12-01 11:05:30 user=admin ip=192.168.1.200 status=FAILED
+2026-12-01 11:05:45 user=admin ip=192.168.1.200 status=FAILED
+2026-12-01 11:06:10 user=admin ip=192.168.1.200 status=FAILED
+2026-12-01 12:00:00 user=guest ip=10.0.0.99 status=FAILED
+2026-12-01 12:15:00 user=guest ip=10.0.0.99 status=FAILED
+2026-12-01 12:30:00 user=guest ip=10.0.0.99 status=FAILED
+2026-12-01 12:45:00 user=guest ip=10.0.0.99 status=FAILED
+2026-12-01 12:59:00 user=guest ip=10.0.0.99 status=FAILED
+2026-12-01 13:05:00 user=ahmed ip=172.16.0.55 status=FAILED
+2026-12-01 13:06:00 user=sara ip=172.16.0.55 status=FAILED
+2026-12-01 13:07:00 user=omar ip=172.16.0.55 status=FAILED
