@@ -1,0 +1,2 @@
+timestamp,ip,user,count,rule
+2026-12-22 10:15:10,192.168.1.50,admin,3,Brute Force Attempt
